@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARHABA: Orzular yo‘lida birinchi qadam</title>
+    <meta name="description" content="Ayollar uchun moliyaviy va AI platformasi. Orzularingizni amalga oshirishda birinchi qadam.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">MARHABA</a>
+            <ul class="nav-links">
+                <li><a href="#muammo">Muammo va Yechim</a></li>
+                <li><a href="#tools">Vositalar</a></li>
+                <li><a href="#team">Jamoa</a></li>
+                <li><a href="#roadmap">Yo'l xaritasi</a></li>
+                <li><a href="#credits">Kreditlar</a></li>
+            </ul>
+            <button class="btn-primary">Boshlash</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Orzular yo‘lida <br> <span class="gradient-text">birinchi qadam</span></h1>
+                <p>Ayollar uchun maxsus moliyaviy savodxonlik va sun'iy intellekt yordamchisi. Biznesingizni rivojlantiring va kelajagingizni quring.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Platformaga kirish</button>
+                    <button class="btn-secondary">Batafsil</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for 3D illustration -->
+                <div class="glass-card hero-card">
+                    <div class="chart-mockup">
+                        <div class="bar" style="height: 40%"></div>
+                        <div class="bar" style="height: 60%"></div>
+                        <div class="bar" style="height: 80%"></div>
+                        <div class="bar" style="height: 50%"></div>
+                        <div class="bar" style="height: 90%"></div>
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-robot"></i> AI Yordamchi
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fas fa-chart-line"></i> Moliya
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- Problem & Solution Section -->
+    <section id="muammo" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Muammo va Yechim</h2>
+                <p>Biznes boshlashdagi qiyinchiliklar va bizning yechimimiz</p>
+            </div>
+            <div class="problem-solution-grid">
+                <div class="card problem-card">
+                    <div class="icon-box error">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Muammo</h3>
+                    <p>Ayollar uchun moliya va kredit olishda duch kelinadigan qiyinchiliklar, murakkab jarayonlar va yetarli ma'lumot yo'qligi.</p>
+                </div>
+                <div class="arrow-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="card solution-card">
+                    <div class="icon-box success">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Yechim</h3>
+                    <p>MARHABA platformasi orqali oson kredit tahlili, AI maslahatchi va bosqichma-bosqich yo'l-yo'riqlar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tools Section -->
+    <section id="tools" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kapital Byudjetlash Vositalari</h2>
+                <p>Loyihangiz samaradorligini oldindan baholang</p>
+            </div>
+            <div class="tools-container">
+                <div class="tool-ui glass-panel">
+                    <div class="tool-header">
+                        <h3>NPV Kalkulyator</h3>
+                        <span class="badge">Interactive</span>
+                    </div>
+                    <div class="tool-body">
+                        <div class="input-group">
+                            <label>Boshlang'ich sarmoya</label>
+                            <input type="number" placeholder="10,000,000 UZS">
+                        </div>
+                        <div class="input-group">
+                            <label>Kutilayotgan daromad (yiliga)</label>
+                            <input type="number" placeholder="5,000,000 UZS">
+                        </div>
+                        <div class="chart-area">
+                            <!-- Simple CSS Chart -->
+                            <div class="simple-line-chart">
+                                <svg viewBox="0 0 100 50">
+                                    <path d="M0,50 Q25,40 50,20 T100,10" fill="none" stroke="#7c3aed" stroke-width="2" />
+                                    <circle cx="0" cy="50" r="2" fill="#2563eb" />
+                                    <circle cx="50" cy="20" r="2" fill="#2563eb" />
+                                    <circle cx="100" cy="10" r="2" fill="#2563eb" />
+                                </svg>
+                            </div>
+                        </div>
+                        <button class="btn-primary full-width">Hisoblash</button>
+                    </div>
+                </div>
+                <div class="ai-chat-ui glass-panel">
+                    <div class="chat-header">
+                        <div class="avatar"><i class="fas fa-robot"></i></div>
+                        <div>
+                            <h4>AI Maslahatchi</h4>
+                            <span class="status">Online</span>
+                        </div>
+                    </div>
+                    <div class="chat-body">
+                        <div class="message bot">Assalomu alaykum! Sizga qanday moliyaviy maslahat kerak?</div>
+                        <div class="message user">Biznes reja tuzishda yordam bering.</div>
+                        <div class="message bot">Albatta! Keling, avval faoliyat turingizni aniqlab olaylik.</div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Xabar yozing...">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Bizning Jamoa</h2>
+                <p>Loyihani yaratgan professional ayollar</p>
+            </div>
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card">
+                    <div class="member-img"></div>
+                    <h3>Sabina Isma</h3>
+                    <p class="role">Product & AI Expert</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/sabina-ismatillaeva-523431128" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-card">
+                    <div class="member-img"></div>
+                    <h3>Mia Odina</h3>
+                    <p class="role">Graphic & UX Designer</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/mia-odinaxon-anvarova-94361b219" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="team-card">
+                    <div class="member-img"></div>
+                    <h3>Zebo Toir</h3>
+                    <p class="role">Finance & Analytics Expert</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/zebotayeer" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <!-- Member 4 -->
+                <div class="team-card">
+                    <div class="member-img"></div>
+                    <h3>Zuli Maxmudova</h3>
+                    <p class="role">Web Developer</p>
+                    <div class="social-links">
+                        <a href="https://github.com/Zulayho27" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rivojlanish Xaritasi</h2>
+                <p>Kelajakdagi rejalarimiz</p>
+            </div>
+            <div class="roadmap-container">
+                <div class="roadmap-card">
+                    <div class="date">Sentabr – Noyabr</div>
+                    <div class="content">G'oya va MVP yaratish</div>
+                </div>
+                <div class="roadmap-card">
+                    <div class="date">Dekabr – Yanvar</div>
+                    <div class="content">Platformani testlash</div>
+                </div>
+                <div class="roadmap-card">
+                    <div class="date">Fevral – Mart</div>
+                    <div class="content">Rasmiy ishga tushirish</div>
+                </div>
+                <div class="roadmap-card">
+                    <div class="date">Aprel</div>
+                    <div class="content">Kengaytirish va yangi xizmatlar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credit Opportunities Section -->
+    <section id="credits" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kredit Imkoniyatlari</h2>
+                <p>Siz uchun mos moliyaviy yechimlar</p>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="business">Biznes</button>
+                <button class="filter-btn" data-filter="education">Ta'lim</button>
+            </div>
+            <div class="credits-grid">
+                <div class="credit-card" data-category="business">
+                    <div class="card-header">
+                        <h3>Kichik Biznes</h3>
+                        <span class="rate">14% dan</span>
+                    </div>
+                    <p>Boshlang'ich tadbirkorlar uchun imtiyozli kreditlar.</p>
+                    <button class="btn-outline">Batafsil</button>
+                </div>
+                <div class="credit-card" data-category="education">
+                    <div class="card-header">
+                        <h3>Ta'lim Krediti</h3>
+                        <span class="rate">10% dan</span>
+                    </div>
+                    <p>Xotin-qizlar ta'limini qo'llab-quvvatlash dasturi.</p>
+                    <button class="btn-outline">Batafsil</button>
+                </div>
+                <div class="credit-card" data-category="business">
+                    <div class="card-header">
+                        <h3>Uskunalar lizingi</h3>
+                        <span class="rate">12% dan</span>
+                    </div>
+                    <p>Ishlab chiqarish uskunalarini sotib olish uchun.</p>
+                    <button class="btn-outline">Batafsil</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>MARHABA</h2>
+                    <p>Ayollar moliyaviy erkinligi sari.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Biz haqimizda</a>
+                    <a href="#">Xizmatlar</a>
+                    <a href="#">Bog'lanish</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MARHABA. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
